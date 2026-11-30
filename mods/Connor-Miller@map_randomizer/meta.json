@@ -1,0 +1,22 @@
+{
+  "id": "map_randomizer",
+  "title": "Map Randomizer",
+  "author": "Connor-Miller",
+  "summary": "Crystal door randomizer: every door and warp shuffled two-way, only seeds proven beatable without stranding you. Johto or full game, optional level scaling and cap.",
+  "version": "0.1.2",
+  "categories": ["GAMEPLAY"],
+  "tags": ["randomizer", "warps", "doors", "crystal", "seeded"],
+  "repo": "https://github.com/Connor-Miller/map_randomizer",
+  "github": "Connor-Miller/map_randomizer",
+  "automatic_version_check": true,
+  "api": 3,
+  "game_version": ">=0.0.0-dev <1.0.0",
+  "games": ["crystal"],
+  "profile": "overhaul",
+  "affects_link": false,
+  "experimental": true,
+  "permissions": ["engine_internals"],
+  "dependencies": [],
+  "conflicts": [],
+  "license": "MIT"
+}
