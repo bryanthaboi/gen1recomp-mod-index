@@ -10,7 +10,7 @@ A seed is only used if the mod's logic proves it can be **beaten** and can't **s
 - puzzle rooms;
 - trainers that block a path.
 
-The logic was also checked by AI playthroughs in the real game. Johto seed 4242 finished 13/13, and full-game seed 4242 finished 22/22, including Red.
+The logic was also checked by AI playthroughs in the real game: seven Johto seeds finished 13/13 across all three difficulties, and full-game seed 4242 finished 22/22, including Red.
 
 ## Options
 
@@ -20,14 +20,16 @@ All of these are set in **MODS**. Seed, scope and field moves are fixed when you
 - **SCOPE:** `full` (the default: all 16 gyms, the Elite Four, Lance and Red) or `johto` (the 8 Johto gyms, the Elite Four and Lance).
 - **FIELD MOVES:** `BADGE ONLY` (the default) lets you use CUT, SURF and the rest once you hold the HM and its badge; no Pokémon has to learn the move. `NEEDS LEARNER` keeps the original rule.
 - **LEVEL SCALING** (on by default): wild, trainer and league levels follow your badge count, so any gym order is playable.
+- **DIFFICULTY:** `EASY` (the default), `MEDIUM` or `HARD`, with scaling on. Medium keeps every opponent above the previous level cap; Hard keeps them within 2 levels of the cap and gives gym leaders, the Elite Four, Lance, Red and the rival 4-6 Pokémon.
 - **LEVEL CAP** (off by default): no EXP past the next required opponent's ace. A reusable **Super Candy** in Key Items brings your team up to the cap.
 - **NPC MARKERS:** a "!" over people who give an item or are needed to progress.
 
 ## Helpers
 
 - **GOALS** in the start menu shows your progress (16 leaders, the Elite Four, Lance and Red, in any order). It also has a **DOORS** page listing every door you've found.
+- **PERMAREPEL** (Key Items): a REPEL you switch on or off that never runs out.
 - **RETURN WING** (Key Items) takes you to the Pokémon Center your next whiteout would use, so a dead end never costs a lost battle.
-- A warning before you walk into a one-way pocket.
+- A warning in a gym whose win would start the Rocket takeover and cut you off.
 
 ## Install
 
@@ -39,5 +41,6 @@ All of these are set in **MODS**. Seed, scope and field moves are fixed when you
 ## Notes
 
 - **Crystal only.** On Gold or Silver the mod leaves every warp as it is.
-- **Experimental.** Human testing has only just started. Please report problems in [Issues](https://github.com/Connor-Miller/map_randomizer/issues).
-- **Engine code.** The mod patches the engine's PACK menu, so the mod manager shows **PATCHES ENGINE CODE**. The patch lets an item-menu row with no label (another mod's PIN, for example) show its name instead of crashing.
+- **Not compatible with Gen1WildUI.** Don't run the two together. This mod works around its PACK and POKEMON BOX crashes, but its PARTY menu still crashes on current engine versions.
+- Please report problems in [Issues](https://github.com/Connor-Miller/map_randomizer/issues).
+- **Engine code.** The mod patches the engine's PACK menu and box names, so the mod manager shows **PATCHES ENGINE CODE**. The patches stop crashes when another mod adds an unlabelled item-menu row (a PIN, for example) or asks for a box name without the save data.
