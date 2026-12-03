@@ -1,4 +1,10 @@
 {
   "version": 1,
-  "failing": {}
+  "failing": {
+    "mods/JOttenmiller@decap_names": {
+      "strikes": 1,
+      "since": "2026-12-03T06:38:00.402Z",
+      "reason": "github \"JOttenmiller/Gen3-Decap\" returned 404 — deleted, renamed away, or made private"
+    }
+  }
 }
