@@ -1,0 +1,20 @@
+{
+  "id": "day_night",
+  "title": "Day & Night",
+  "author": "somekindawizard",
+  "version": "1.1.0",
+  "categories": ["ART"],
+  "repo": "https://github.com/somekindawizard/rse-day-night",
+  "github": "somekindawizard/rse-day-night",
+  "automatic_version_check": true,
+  "summary": "Morning, day, evening and night on Emerald, Ruby and Sapphire's outdoor maps, following the game's clock, with lit windows and doors after dark.",
+  "tags": ["time of day", "night", "lighting", "visual", "emerald", "ruby", "sapphire"],
+  "api": 2,
+  "game_version": ">=0.4.0 <2.0.0",
+  "games": ["emerald", "ruby", "sapphire"],
+  "profile": "content",
+  "permissions": ["engine_internals"],
+  "dependencies": [],
+  "conflicts": [],
+  "license": "MIT"
+}
