@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T20:05:19.740Z",
+  "generated_at": "2026-12-06T06:36:26.047Z",
   "count": 254,
   "cart_count": 3,
   "categories": [
@@ -61,10 +61,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 1536,
-        "recent": 372,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 1542,
+        "recent": 367,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -104,10 +104,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 787,
-        "recent": 165,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 791,
+        "recent": 163,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -145,10 +145,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 10040,
-        "recent": 626,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 10049,
+        "recent": 613,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -185,10 +185,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 1262,
-        "recent": 181,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 1267,
+        "recent": 179,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -230,10 +230,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 1195,
-        "recent": 213,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 1199,
+        "recent": 210,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -282,10 +282,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 1879,
-        "recent": 206,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 1885,
+        "recent": 207,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -331,10 +331,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 458,
-        "recent": 210,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 462,
+        "recent": 203,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -403,10 +403,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 879,
-        "recent": 170,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 883,
+        "recent": 169,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -454,10 +454,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 1519,
-        "recent": 181,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 1523,
+        "recent": 180,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -494,10 +494,10 @@
       "latest": null,
       "update_check": "held: a newer release did not pass the sandbox scan (lib/seasonal/Cache.lua:7 require(\"ffi\") — the sandbox denies ffi (it grants arbitrary C calls))",
       "downloads": {
-        "total": 123031,
-        "recent": 2421,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 123066,
+        "recent": 2354,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -605,10 +605,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 26550,
-        "recent": 1520,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 26574,
+        "recent": 1492,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -655,10 +655,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 721,
-        "recent": 188,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 725,
+        "recent": 186,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -713,10 +713,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 1860,
-        "recent": 268,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 1865,
+        "recent": 267,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -760,10 +760,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 7981,
-        "recent": 213,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 7985,
+        "recent": 209,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -814,10 +814,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 610,
-        "recent": 160,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 614,
+        "recent": 156,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -865,10 +865,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 6769,
-        "recent": 787,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 6786,
+        "recent": 789,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -917,10 +917,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 1113,
-        "recent": 190,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 1118,
+        "recent": 188,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -969,10 +969,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 2363,
-        "recent": 302,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 2371,
+        "recent": 300,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -1025,10 +1025,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 3856,
-        "recent": 218,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 3861,
+        "recent": 217,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -1067,10 +1067,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 1517,
-        "recent": 386,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 1525,
+        "recent": 380,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -1111,10 +1111,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 4761,
-        "recent": 204,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 4766,
+        "recent": 203,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -1150,10 +1150,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 1854,
-        "recent": 185,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 1858,
+        "recent": 184,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -1191,10 +1191,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 1136,
-        "recent": 191,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 1140,
+        "recent": 188,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -1258,10 +1258,10 @@
       "latest": null,
       "update_check": "no installable release",
       "downloads": {
-        "total": 1774,
-        "recent": 235,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 1780,
+        "recent": 232,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -1307,10 +1307,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 1287,
-        "recent": 180,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 1291,
+        "recent": 177,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -1351,10 +1351,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 7580,
-        "recent": 426,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 7585,
+        "recent": 416,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -1404,10 +1404,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 692,
-        "recent": 213,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 696,
+        "recent": 210,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -1449,10 +1449,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 7446,
-        "recent": 312,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 7450,
+        "recent": 301,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -1495,10 +1495,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 2037,
-        "recent": 208,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 2041,
+        "recent": 206,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -1553,10 +1553,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 3928,
-        "recent": 1573,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 3948,
+        "recent": 1541,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -1605,10 +1605,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 3518,
-        "recent": 295,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 3523,
+        "recent": 290,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -1677,10 +1677,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 255,
-        "recent": 235,
+        "total": 261,
+        "recent": 241,
         "window_days": 21,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -1733,10 +1733,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 563,
-        "recent": 293,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 567,
+        "recent": 291,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -1789,10 +1789,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 496,
-        "recent": 245,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 500,
+        "recent": 243,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -1847,10 +1847,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 767,
-        "recent": 338,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 772,
+        "recent": 333,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -1896,10 +1896,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 609,
-        "recent": 163,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 613,
+        "recent": 161,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -2008,10 +2008,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 2398,
-        "recent": 230,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 2402,
+        "recent": 228,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -2059,10 +2059,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 646,
-        "recent": 197,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 652,
+        "recent": 195,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -2101,10 +2101,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 655,
-        "recent": 159,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 659,
+        "recent": 157,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -2155,10 +2155,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 189,
-        "recent": 179,
+        "total": 193,
+        "recent": 183,
         "window_days": 28,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -2195,10 +2195,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 845,
-        "recent": 183,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 850,
+        "recent": 182,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -2238,10 +2238,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 8530,
-        "recent": 561,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 8539,
+        "recent": 554,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -2289,10 +2289,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 1944,
-        "recent": 1001,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 1954,
+        "recent": 985,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -2338,10 +2338,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 511,
-        "recent": 203,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 515,
+        "recent": 195,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -2387,10 +2387,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 496,
-        "recent": 202,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 501,
+        "recent": 195,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -2436,10 +2436,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 1105,
+        "total": 1111,
         "recent": 191,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -2475,10 +2475,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 143,
-        "recent": 132,
+        "total": 147,
+        "recent": 136,
         "window_days": 21,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -2524,10 +2524,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 652,
-        "recent": 296,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 657,
+        "recent": 278,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -2570,10 +2570,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 38444,
-        "recent": 2656,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 38478,
+        "recent": 2608,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -2622,10 +2622,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 681,
-        "recent": 174,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 686,
+        "recent": 172,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -2705,10 +2705,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 1233,
-        "recent": 956,
+        "total": 1243,
+        "recent": 966,
         "window_days": 28,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -2754,10 +2754,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 800,
-        "recent": 174,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 805,
+        "recent": 173,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -2823,10 +2823,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 1614,
-        "recent": 399,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 1624,
+        "recent": 395,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -2855,10 +2855,10 @@
       "latest": null,
       "update_check": "no installable release",
       "downloads": {
-        "total": 1729,
-        "recent": 230,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 1735,
+        "recent": 227,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -2959,10 +2959,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 16279,
-        "recent": 714,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 16290,
+        "recent": 693,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -3008,10 +3008,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 13192,
-        "recent": 691,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 13202,
+        "recent": 675,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -3086,10 +3086,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 1918,
-        "recent": 239,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 1923,
+        "recent": 237,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -3140,10 +3140,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 11993,
-        "recent": 1032,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 12007,
+        "recent": 1008,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -3197,10 +3197,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 423,
-        "recent": 213,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 428,
+        "recent": 211,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -3258,10 +3258,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 417,
-        "recent": 207,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 424,
+        "recent": 206,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -3311,10 +3311,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 803,
-        "recent": 185,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 810,
+        "recent": 186,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -3366,10 +3366,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 159,
-        "recent": 152,
+        "total": 163,
+        "recent": 156,
         "window_days": 21,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -3417,10 +3417,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 44941,
-        "recent": 2175,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 44962,
+        "recent": 2086,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -3468,10 +3468,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 4490,
-        "recent": 356,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 4496,
+        "recent": 340,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -3518,10 +3518,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 47681,
-        "recent": 2336,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 47715,
+        "recent": 2294,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -3573,10 +3573,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 1669,
-        "recent": 357,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 1675,
+        "recent": 350,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -3626,10 +3626,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 3044,
-        "recent": 469,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 3056,
+        "recent": 472,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -3676,10 +3676,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 704,
+        "total": 709,
         "recent": 182,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -3731,10 +3731,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 3070,
-        "recent": 720,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 3083,
+        "recent": 711,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -3785,10 +3785,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 1014,
+        "total": 1019,
         "recent": 228,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -3836,10 +3836,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 3653,
+        "total": 3662,
         "recent": 308,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -3893,10 +3893,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 803,
-        "recent": 190,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 809,
+        "recent": 191,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -3954,10 +3954,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 1042,
+        "total": 1049,
         "recent": 236,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -4010,10 +4010,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 2641,
-        "recent": 640,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 2654,
+        "recent": 636,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -4063,10 +4063,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 1610,
-        "recent": 334,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 1619,
+        "recent": 329,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -4114,10 +4114,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 1391,
-        "recent": 190,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 1396,
+        "recent": 189,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -4173,10 +4173,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 1197,
+        "total": 1202,
         "recent": 241,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -4229,10 +4229,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 2454,
-        "recent": 627,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 2465,
+        "recent": 611,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -4269,10 +4269,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 18893,
-        "recent": 686,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 18900,
+        "recent": 657,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -4327,10 +4327,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 881,
+        "total": 886,
         "recent": 199,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -4372,10 +4372,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 4959,
-        "recent": 583,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 4971,
+        "recent": 572,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -4430,10 +4430,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 670,
-        "recent": 182,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 676,
+        "recent": 184,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -4486,10 +4486,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 1565,
-        "recent": 369,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 1571,
+        "recent": 361,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -4540,10 +4540,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 2038,
-        "recent": 565,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 2046,
+        "recent": 555,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -4598,10 +4598,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 9145,
-        "recent": 1598,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 9168,
+        "recent": 1579,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -4655,10 +4655,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 9187,
-        "recent": 1559,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 9208,
+        "recent": 1536,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -4708,10 +4708,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 1301,
-        "recent": 356,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 1306,
+        "recent": 347,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -4763,10 +4763,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 1054,
-        "recent": 245,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 1059,
+        "recent": 242,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -4819,10 +4819,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 682,
-        "recent": 213,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 690,
+        "recent": 214,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -4857,10 +4857,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 673,
-        "recent": 183,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 678,
+        "recent": 182,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -4899,10 +4899,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 780,
-        "recent": 172,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 784,
+        "recent": 169,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -4951,10 +4951,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 290,
-        "recent": 226,
+        "total": 296,
+        "recent": 232,
         "window_days": 27,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -5008,10 +5008,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 398,
-        "recent": 340,
+        "total": 405,
+        "recent": 347,
         "window_days": 27,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -5061,10 +5061,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 1152,
-        "recent": 829,
+        "total": 1172,
+        "recent": 849,
         "window_days": 27,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -5114,10 +5114,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 505,
-        "recent": 164,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 509,
+        "recent": 161,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -5166,10 +5166,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 5978,
-        "recent": 280,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 5982,
+        "recent": 277,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -5218,10 +5218,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 789,
-        "recent": 183,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 800,
+        "recent": 188,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -5262,10 +5262,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 2398,
-        "recent": 205,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 2404,
+        "recent": 204,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -5416,10 +5416,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 631,
-        "recent": 205,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 636,
+        "recent": 204,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -5468,10 +5468,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 670,
-        "recent": 182,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 675,
+        "recent": 180,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -5507,10 +5507,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 754,
-        "recent": 209,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 760,
+        "recent": 206,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -5544,10 +5544,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 778,
-        "recent": 239,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 783,
+        "recent": 237,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -5598,10 +5598,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 751,
-        "recent": 180,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 756,
+        "recent": 179,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -5640,10 +5640,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 734,
-        "recent": 156,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 738,
+        "recent": 154,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -5697,10 +5697,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 2156,
-        "recent": 264,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 2163,
+        "recent": 263,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -5736,10 +5736,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 2574,
-        "recent": 176,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 2579,
+        "recent": 175,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -5786,10 +5786,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 5374,
-        "recent": 656,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 5385,
+        "recent": 641,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -5850,10 +5850,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 31271,
-        "recent": 3473,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 31312,
+        "recent": 3364,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -5901,10 +5901,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 3568,
-        "recent": 768,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 3584,
+        "recent": 757,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -5955,10 +5955,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 5230,
-        "recent": 403,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 5235,
+        "recent": 393,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -6018,10 +6018,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 9224,
-        "recent": 456,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 9230,
+        "recent": 450,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -6097,10 +6097,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 446,
-        "recent": 212,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 450,
+        "recent": 205,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -6150,10 +6150,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 580,
-        "recent": 190,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 584,
+        "recent": 188,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -6198,10 +6198,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 2610,
-        "recent": 299,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 2618,
+        "recent": 296,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -6250,10 +6250,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 1804,
-        "recent": 221,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 1808,
+        "recent": 217,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -6309,10 +6309,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 5123,
-        "recent": 512,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 5132,
+        "recent": 503,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -6362,10 +6362,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 2409,
+        "total": 2415,
         "recent": 234,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -6428,10 +6428,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 2120,
-        "recent": 838,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 2141,
+        "recent": 826,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -6478,10 +6478,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 1729,
-        "recent": 304,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 1737,
+        "recent": 294,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -6529,10 +6529,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 17854,
-        "recent": 1046,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 17869,
+        "recent": 1019,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -6588,10 +6588,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 8466,
-        "recent": 598,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 8474,
+        "recent": 593,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -6647,10 +6647,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 4115,
-        "recent": 416,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 4122,
+        "recent": 411,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -6674,8 +6674,8 @@
       "downloads": {
         "total": 91,
         "recent": 5,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -6720,10 +6720,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 1525,
-        "recent": 167,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 1529,
+        "recent": 165,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -6777,10 +6777,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 494,
+        "total": 498,
         "recent": 175,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -6825,10 +6825,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 1633,
-        "recent": 217,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 1639,
+        "recent": 214,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -6872,10 +6872,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 7180,
-        "recent": 387,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 7187,
+        "recent": 381,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -6913,10 +6913,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 7161,
-        "recent": 393,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 7168,
+        "recent": 389,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -6958,10 +6958,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 2353,
+        "total": 2359,
         "recent": 206,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -7003,10 +7003,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 3156,
-        "recent": 251,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 3161,
+        "recent": 246,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -7048,10 +7048,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 880,
-        "recent": 232,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 885,
+        "recent": 231,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -7096,10 +7096,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 272,
-        "recent": 243,
+        "total": 279,
+        "recent": 250,
         "window_days": 21,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -7144,10 +7144,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 518,
-        "recent": 179,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 522,
+        "recent": 177,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -7186,10 +7186,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 567,
-        "recent": 160,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 571,
+        "recent": 158,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -7228,10 +7228,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 508,
-        "recent": 194,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 512,
+        "recent": 192,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -7280,10 +7280,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 6925,
-        "recent": 393,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 6932,
+        "recent": 383,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -7324,10 +7324,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 3930,
-        "recent": 450,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 3940,
+        "recent": 440,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -7381,10 +7381,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 1675,
-        "recent": 271,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 1682,
+        "recent": 266,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -7411,8 +7411,8 @@
       "downloads": {
         "total": 0,
         "recent": 0,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -7547,10 +7547,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 607,
-        "recent": 192,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 612,
+        "recent": 191,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -7590,10 +7590,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 752,
-        "recent": 390,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 762,
+        "recent": 389,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -7638,10 +7638,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 741,
-        "recent": 190,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 746,
+        "recent": 189,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -7688,10 +7688,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 1960,
-        "recent": 254,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 1967,
+        "recent": 253,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -7738,10 +7738,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 1014,
-        "recent": 221,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 1021,
+        "recent": 218,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -7791,10 +7791,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 3851,
-        "recent": 308,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 3858,
+        "recent": 306,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -7845,10 +7845,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 1780,
-        "recent": 324,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 1787,
+        "recent": 321,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -7927,10 +7927,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 1681,
-        "recent": 211,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 1686,
+        "recent": 210,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -7957,8 +7957,8 @@
       "downloads": {
         "total": 0,
         "recent": 0,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -8002,10 +8002,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 1845,
-        "recent": 224,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 1850,
+        "recent": 221,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -8049,10 +8049,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 4129,
-        "recent": 258,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 4135,
+        "recent": 259,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -8095,10 +8095,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 4913,
-        "recent": 578,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 4927,
+        "recent": 572,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -8151,10 +8151,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 30497,
-        "recent": 2849,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 30541,
+        "recent": 2790,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -8235,10 +8235,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 905,
-        "recent": 316,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 915,
+        "recent": 302,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -8281,10 +8281,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 23806,
-        "recent": 782,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 23816,
+        "recent": 765,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -8324,10 +8324,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 72777,
-        "recent": 2874,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 72819,
+        "recent": 2813,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -8365,10 +8365,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 1984,
-        "recent": 222,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 1988,
+        "recent": 218,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -8514,10 +8514,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 616,
-        "recent": 180,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 626,
+        "recent": 185,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -8557,10 +8557,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 7415,
-        "recent": 427,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 7422,
+        "recent": 421,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -8608,10 +8608,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 1219,
-        "recent": 192,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 1223,
+        "recent": 189,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -8664,10 +8664,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 7608,
-        "recent": 290,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 7618,
+        "recent": 293,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -8718,10 +8718,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 1085,
-        "recent": 956,
+        "total": 1099,
+        "recent": 970,
         "window_days": 28,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -8771,10 +8771,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 1085,
-        "recent": 641,
+        "total": 1099,
+        "recent": 655,
         "window_days": 21,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -8807,10 +8807,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 613,
-        "recent": 164,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 618,
+        "recent": 163,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -8862,10 +8862,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 2789,
-        "recent": 434,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 2801,
+        "recent": 429,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -8974,10 +8974,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 885,
-        "recent": 174,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 890,
+        "recent": 173,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -9022,10 +9022,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 615,
-        "recent": 195,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 622,
+        "recent": 196,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -9080,10 +9080,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 2004,
-        "recent": 252,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 2010,
+        "recent": 248,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -9127,10 +9127,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 9788,
-        "recent": 325,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 9793,
+        "recent": 319,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -9205,10 +9205,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 26213,
-        "recent": 2043,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 26239,
+        "recent": 1991,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -9256,10 +9256,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 766,
-        "recent": 184,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 771,
+        "recent": 181,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -9308,10 +9308,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 913,
-        "recent": 171,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 918,
+        "recent": 170,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -9361,10 +9361,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 993,
+        "total": 999,
         "recent": 170,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -9418,10 +9418,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 914,
-        "recent": 364,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 924,
+        "recent": 360,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -9473,10 +9473,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 713,
-        "recent": 172,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 718,
+        "recent": 171,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -9531,10 +9531,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 583,
-        "recent": 173,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 588,
+        "recent": 172,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -9580,10 +9580,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 671,
-        "recent": 267,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 678,
+        "recent": 264,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -9625,10 +9625,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 20655,
-        "recent": 1155,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 20670,
+        "recent": 1123,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -9677,10 +9677,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 3106,
-        "recent": 376,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 3114,
+        "recent": 374,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -9755,10 +9755,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 2293,
-        "recent": 390,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 2302,
+        "recent": 384,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -9802,10 +9802,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 1096,
+        "total": 1102,
         "recent": 182,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -9846,10 +9846,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 745,
-        "recent": 168,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 749,
+        "recent": 166,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -9900,10 +9900,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 502,
-        "recent": 239,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 507,
+        "recent": 235,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -9941,8 +9941,8 @@
       "downloads": {
         "total": 0,
         "recent": 0,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -10024,10 +10024,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 699,
-        "recent": 186,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 704,
+        "recent": 187,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -10064,10 +10064,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 675,
-        "recent": 168,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 680,
+        "recent": 167,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -10119,10 +10119,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 1692,
-        "recent": 288,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 1700,
+        "recent": 287,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -10166,10 +10166,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 13404,
-        "recent": 584,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 13414,
+        "recent": 573,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -10246,10 +10246,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 1088,
-        "recent": 173,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 1093,
+        "recent": 172,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -10300,10 +10300,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 11742,
-        "recent": 314,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 11745,
+        "recent": 305,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -10357,10 +10357,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 914,
-        "recent": 204,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 919,
+        "recent": 201,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -10399,10 +10399,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 963,
-        "recent": 221,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 967,
+        "recent": 217,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -10451,10 +10451,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 2512,
-        "recent": 244,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 2518,
+        "recent": 243,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -10528,10 +10528,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 1089,
+        "total": 1095,
         "recent": 253,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -10572,10 +10572,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 701,
-        "recent": 197,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 705,
+        "recent": 195,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -10634,10 +10634,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 689,
-        "recent": 223,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 695,
+        "recent": 218,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -10680,10 +10680,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 12552,
-        "recent": 597,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 12563,
+        "recent": 588,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -10721,10 +10721,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 1165,
+        "total": 1172,
         "recent": 242,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -10764,10 +10764,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 2697,
-        "recent": 461,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 2708,
+        "recent": 443,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -10823,10 +10823,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 4038,
+        "total": 4046,
         "recent": 359,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -10870,10 +10870,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 19741,
-        "recent": 818,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 19755,
+        "recent": 808,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -10922,10 +10922,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 6143,
-        "recent": 1071,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 6162,
+        "recent": 1049,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -10973,10 +10973,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 1412,
-        "recent": 326,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 1419,
+        "recent": 323,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -11019,10 +11019,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 25030,
-        "recent": 1016,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 25047,
+        "recent": 997,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -11065,10 +11065,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 9694,
-        "recent": 383,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 9701,
+        "recent": 381,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -11113,10 +11113,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 4192,
-        "recent": 246,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 4198,
+        "recent": 243,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -11159,10 +11159,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 12015,
-        "recent": 470,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 12025,
+        "recent": 457,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -11211,10 +11211,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 901,
-        "recent": 191,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 907,
+        "recent": 188,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -11253,10 +11253,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 5410,
-        "recent": 317,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 5418,
+        "recent": 309,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -11301,10 +11301,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 525,
-        "recent": 185,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 529,
+        "recent": 183,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -11355,10 +11355,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 4017,
-        "recent": 496,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 4024,
+        "recent": 483,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -11409,10 +11409,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 4105,
-        "recent": 686,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 4111,
+        "recent": 670,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -11456,10 +11456,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 4561,
-        "recent": 1511,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 4588,
+        "recent": 1481,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -11539,10 +11539,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 564,
-        "recent": 164,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 569,
+        "recent": 163,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -11591,10 +11591,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 2242,
-        "recent": 193,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 2247,
+        "recent": 192,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -11636,10 +11636,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 16266,
-        "recent": 632,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 16278,
+        "recent": 621,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -11686,10 +11686,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 17011,
-        "recent": 892,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 17019,
+        "recent": 867,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -11740,10 +11740,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 2851,
-        "recent": 1342,
+        "total": 2870,
+        "recent": 1361,
         "window_days": 28,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -11792,10 +11792,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 93208,
-        "recent": 4127,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 93263,
+        "recent": 4045,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -11836,10 +11836,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 2229,
-        "recent": 482,
+        "total": 2240,
+        "recent": 493,
         "window_days": 27,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -11866,23 +11866,23 @@
       "description_url": "data/mods/Wooble@national_dex_gen3/description.md",
       "summary": "Data Only: All 1025 Pokémon in FireRed, LeafGreen, Ruby, Sapphire and Emerald. Catch, train, evolve and battle with every species from Turtwig to Pecharunt.",
       "latest": {
-        "version": "1.22.2",
-        "tag": "v1.22.2",
-        "name": "1.22.2",
+        "version": "1.22.3",
+        "tag": "v1.22.3",
+        "name": "1.22.3",
         "prerelease": false,
-        "published_at": "2026-12-05T19:55:22Z",
+        "published_at": "2026-12-05T20:43:13Z",
         "zip": {
-          "name": "national_dex_gen3-1.22.2.zip",
-          "url": "https://github.com/poooooby/national_dex_gen3/releases/download/v1.22.2/national_dex_gen3-1.22.2.zip",
-          "size": 18491357
+          "name": "national_dex_gen3-1.22.3.zip",
+          "url": "https://github.com/poooooby/national_dex_gen3/releases/download/v1.22.3/national_dex_gen3-1.22.3.zip",
+          "size": 18491621
         }
       },
       "update_check": "ok",
       "downloads": {
-        "total": 2398,
-        "recent": 1384,
+        "total": 2431,
+        "recent": 1417,
         "window_days": 27,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -11925,10 +11925,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 1630,
-        "recent": 824,
+        "total": 1639,
+        "recent": 833,
         "window_days": 21,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -11971,10 +11971,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 859,
-        "recent": 710,
+        "total": 876,
+        "recent": 727,
         "window_days": 21,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -12017,10 +12017,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 8888,
-        "recent": 399,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 8894,
+        "recent": 388,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     }
   ],
@@ -12077,10 +12077,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 1667,
-        "recent": 343,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 1673,
+        "recent": 336,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -12144,10 +12144,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 4328,
-        "recent": 801,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 4339,
+        "recent": 781,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     },
     {
@@ -12230,10 +12230,10 @@
       },
       "update_check": "ok",
       "downloads": {
-        "total": 4530,
-        "recent": 852,
-        "window_days": 31,
-        "as_of": "2026-12-05T20:05:19.740Z"
+        "total": 4542,
+        "recent": 834,
+        "window_days": 30,
+        "as_of": "2026-12-06T06:36:26.047Z"
       }
     }
   ]
