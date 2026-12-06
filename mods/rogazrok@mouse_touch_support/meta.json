@@ -1,0 +1,43 @@
+{
+  "id": "mouse_touch_support",
+  "title": "Mouse & Touch Support",
+  "author": "rogazrok",
+  "version": "1.0.0",
+  "categories": [
+    "UI",
+    "QOL"
+  ],
+  "repo": "https://github.com/rogazrok/mouse-touch-support",
+  "summary": "Play with the mouse or by touch: point at menu rows, click to choose, drag party Pokémon to switch, type names on the keyboard. All 11 games.",
+  "tags": [
+    "mouse",
+    "touch",
+    "controls",
+    "menus",
+    "keyboard",
+    "mobile",
+    "qol"
+  ],
+  "github": "rogazrok/mouse-touch-support",
+  "license": "MIT",
+  "permissions": [
+    "engine_internals"
+  ],
+  "api": 2,
+  "game_version": ">=0.4.9 <2.0.0",
+  "profile": "content",
+  "games": [
+    "red",
+    "blue",
+    "yellow",
+    "gold",
+    "silver",
+    "crystal",
+    "firered",
+    "leafgreen",
+    "ruby",
+    "sapphire",
+    "emerald"
+  ],
+  "experimental": false
+}
