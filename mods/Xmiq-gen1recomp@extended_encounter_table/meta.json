@@ -1,0 +1,28 @@
+{
+  "id": "extended_encounter_table",
+  "title": "Extended Encounter Table",
+  "author": "Xmiq-gen1recomp",
+  "version": "1.0.0",
+  "categories": [
+    "LIBRARY"
+  ],
+  "repo": "https://github.com/xmiq-gen1recomp/extended_encounter_table",
+  "github": "xmiq-gen1recomp/extended_encounter_table",
+  "api": 2,
+  "profile": "content",
+  "summary": "Lets mods add weighted wild encounters while keeping the original slots reachable in Generations 1, 2, and 3.",
+  "games": [
+    "red",
+    "blue",
+    "yellow",
+    "gold",
+    "silver",
+    "crystal",
+    "firered",
+    "leafgreen",
+    "ruby",
+    "sapphire",
+    "emerald"
+  ],
+  "license": "MIT"
+}
