@@ -1,0 +1,18 @@
+{
+  "id": "supervoxel69",
+  "title": "SuperVoxel69",
+  "author": "bryanthaboi",
+  "summary": "The overworld in 3D voxels for every game: Red, Blue, Yellow, Gold, Silver, Crystal, FireRed, LeafGreen, Ruby, Sapphire and Emerald.",
+  "version": "0.1.0",
+  "categories": ["ART"],
+  "tags": ["voxel", "3d", "overworld", "graphics"],
+  "repo": "https://github.com/bryanthaboi/supervoxel69",
+  "github": "bryanthaboi/supervoxel69",
+  "automatic_version_check": true,
+  "api": 2,
+  "game_version": "0.0.0-dev || >=0.1.37 <2.0.0",
+  "profile": "content",
+  "affects_link": false,
+  "permissions": ["engine_internals", "compute"],
+  "conflicts": ["DRAMATIC_SHAPE", "ds_fp_ceiling", "dramatic_shape_brick", "BATTLE_ART_VOXEL_FORK", "DRAMALESS_SHAPE", "potato_voxel", "voxel_world_gen3", "gmarcs_gen2_voxel_mod", "TERRARIUM"]
+}
