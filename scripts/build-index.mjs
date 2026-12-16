@@ -46,6 +46,7 @@ const outDir = join(repoRoot, 'site', 'data');
 const withReleases = process.argv.includes('--releases');
 const token = process.env.GITHUB_TOKEN || '';
 const moderation = loadModeration(join(repoRoot, '.health', 'moderation.json'));
+const featured = JSON.parse(readFileSync(join(repoRoot, 'featured.json'), 'utf8'));
 
 const schema = loadSchema(repoRoot);
 const cartSchema = loadCartSchema(repoRoot);
@@ -63,6 +64,12 @@ copyFileSync(join(repoRoot, 'scripts', 'lib', 'jsonschema.mjs'), join(repoRoot, 
 const mods = collect(modsDir, 'mods', schema, checkModFolder);
 const carts = collect(cartsDir, 'carts', cartSchema, checkCartFolder);
 const everything = [...mods, ...carts];
+for (const root of ['mods', 'carts']) {
+  const listed = new Set((root === 'mods' ? mods : carts).map((entry) => entry.folder));
+  for (const folder of featured[root] ?? []) {
+    if (!listed.has(folder)) console.error(`featured.json: ${root}/${folder} is not in the index`);
+  }
+}
 
 const cartRows = new Set(carts);
 if (withReleases) {
@@ -150,6 +157,7 @@ function collect(dir, root, entrySchema, check) {
       summary: meta.summary || firstLine(description),
       latest: null,
       update_check: meta.github && meta.automatic_version_check !== false ? 'pending' : 'off',
+      featured: (featured[root] ?? []).includes(folder),
       downloads: null,
       downloads_key: root === 'mods' ? folder : `${root}/${folder}`,
     });
