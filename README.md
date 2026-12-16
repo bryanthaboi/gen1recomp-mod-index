@@ -273,6 +273,7 @@ node scripts/build-index.mjs && python3 -m http.server -d site 8080
 | `schema/` | the meta.json JSON Schemas — the source of truth for both CI and the site |
 | `scripts/` | validate, link check, index build, health probe, sandbox scan |
 | `blocklist.json` | names CI refuses to list, with a reason and a date |
+| `featured.json` | folders the index marks `featured: true`; the game lists them first until the player picks a sort |
 | `.health/` | strike counts, cumulative download totals, and which release version last passed the scan |
 | `site/` | the GitHub Pages submission helper |
 | `oauth-worker/` | optional: the code→token exchange behind "Sign in with GitHub" |
