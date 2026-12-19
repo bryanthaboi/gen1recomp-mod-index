@@ -1,0 +1,33 @@
+{
+  "id": "hidden_item_sparkles",
+  "title": "Hidden Item Sparkles",
+  "author": "depende3000",
+  "summary": "Marks every hidden item you haven't picked up yet with a blinking sparkle on the overworld, in 2D, TILT and 3D mods like Dramaless Shape. H hides or shows them.",
+  "version": "1.1.0",
+  "categories": [
+    "QOL"
+  ],
+  "tags": [
+    "hidden items",
+    "itemfinder",
+    "overworld",
+    "3d",
+    "gen 1"
+  ],
+  "repo": "https://github.com/depende3000/hidden_item_sparkles",
+  "github": "depende3000/hidden_item_sparkles",
+  "automatic_version_check": true,
+  "api": 2,
+  "game_version": ">=0.1.37 <2.0.0",
+  "games": [
+    "gen1"
+  ],
+  "profile": "content",
+  "affects_link": false,
+  "permissions": [
+    "engine_internals"
+  ],
+  "dependencies": [],
+  "conflicts": [],
+  "license": "MIT"
+}
