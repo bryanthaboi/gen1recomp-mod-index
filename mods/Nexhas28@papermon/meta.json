@@ -1,0 +1,17 @@
+{
+  "id": "papermon",
+  "title": "Papermon",
+  "author": "Nexhas28",
+  "summary": "HD-2D field renderer for FireRed: 3D towns, interiors, water, shadows and depth of field. Includes a small Crystal preview.",
+  "version": "1.10.4",
+  "categories": ["ART"],
+  "tags": ["hd-2d", "3d", "overworld", "graphics", "hgss", "firered"],
+  "repo": "https://github.com/Nexhas28/papermon",
+  "github": "Nexhas28/papermon",
+  "automatic_version_check": true,
+  "api": 2,
+  "games": ["firered", "crystal"],
+  "profile": "content",
+  "permissions": ["engine_internals"],
+  "license": "GPL-3.0"
+}
