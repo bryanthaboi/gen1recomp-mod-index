@@ -1,0 +1,46 @@
+{
+  "id": "gleaming_crystal",
+  "title": "Gleaming Crystal",
+  "author": "gpicart",
+  "tags": [
+    "cart",
+    "crystal",
+    "polished crystal",
+    "3d",
+    "voxel",
+    "ui",
+    "johto",
+    "kanto"
+  ],
+  "repo": "https://github.com/gpicart/gleaming-crystal",
+  "github": "gpicart/gleaming-crystal",
+  "downloadURL": "https://github.com/gpicart/gleaming-crystal/releases/latest/download/cart-gleaming_crystal.zip",
+  "automatic_version_check": true,
+  "license": "GPL-3.0-only with Section 7 terms",
+  "summary": "Polished Crystal 3.2.3 on the Crystal engine, from your own ROM, in 3D with Gmarc's Voxel Mod",
+  "version": "1.0.2",
+  "base": "crystal",
+  "seal": "sealed+",
+  "shell": "#5b3f8c",
+  "mods": [
+    {
+      "id": "gmarcs_gen2_voxel_mod",
+      "source": "github",
+      "repo": "gmarcmods/gmarcs_gen2_voxel_mod",
+      "version": "1.0.19",
+      "sha256": "abc7a65dd63ff3422857431c85ef38b76618796392937d1e6f70818ca9e80bab"
+    },
+    {
+      "id": "gleaming_crystal",
+      "source": "github",
+      "repo": "gpicart/gleaming-crystal",
+      "version": "1.0.2",
+      "sha256": "57c43808d5b2e0f1873346b3490ab5a49364963bd8a7fcb89dba074f72ef02ab"
+    }
+  ],
+  "load_order": [
+    "gmarcs_gen2_voxel_mod",
+    "gleaming_crystal"
+  ],
+  "game_version": ">=0.4.7"
+}
