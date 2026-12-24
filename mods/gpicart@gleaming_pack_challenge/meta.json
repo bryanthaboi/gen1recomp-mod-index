@@ -1,0 +1,39 @@
+{
+  "id": "gleaming_pack_challenge",
+  "title": "Hard Mode Pack",
+  "author": "gpicart",
+  "summary": "A hard mode for Pokemon Gold, Silver and Crystal in one install: Gleaming AI, Difficulty, Scaling, EVs and Runs: a smarter AI, harder bosses, level scaling and run rules.",
+  "categories": [
+    "BALANCE"
+  ],
+  "tags": [
+    "gold",
+    "silver",
+    "crystal",
+    "pack",
+    "difficulty",
+    "hard",
+    "pack-challenge"
+  ],
+  "repo": "https://github.com/gpicart/gleaming-crystal-mods",
+  "github": "gpicart/gleaming-crystal-mods",
+  "automatic_version_check": true,
+  "games": [
+    "gold",
+    "silver",
+    "crystal"
+  ],
+  "license": "GPL-3.0-only with Section 7 terms",
+  "version": "1.0.1",
+  "api": 2,
+  "game_version": ">=0.4.7",
+  "profile": "content",
+  "permissions": [],
+  "dependencies": [
+    "gleaming_ai@>=1.0.0#gpicart/gleaming-crystal-mods",
+    "gleaming_evs@>=1.0.0#gpicart/gleaming-crystal-mods",
+    "gleaming_difficulty@>=1.0.0#gpicart/gleaming-crystal-mods",
+    "gleaming_scaling@>=1.0.0#gpicart/gleaming-crystal-mods",
+    "gleaming_runs@>=1.0.0#gpicart/gleaming-crystal-mods"
+  ]
+}

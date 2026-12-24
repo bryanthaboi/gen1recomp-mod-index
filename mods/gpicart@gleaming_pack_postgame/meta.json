@@ -1,0 +1,33 @@
+{
+  "id": "gleaming_pack_postgame",
+  "title": "Postgame Content Pack",
+  "author": "gpicart",
+  "summary": "Postgame content for Pokemon Crystal in one install: Gleaming Frontier, Rematch and Records: a battle frontier with a BP shop, leader rematches and records.",
+  "categories": [
+    "GAMEPLAY"
+  ],
+  "tags": [
+    "crystal",
+    "pack",
+    "postgame",
+    "battle facility",
+    "pack-postgame"
+  ],
+  "repo": "https://github.com/gpicart/gleaming-crystal-mods",
+  "github": "gpicart/gleaming-crystal-mods",
+  "automatic_version_check": true,
+  "games": [
+    "crystal"
+  ],
+  "license": "GPL-3.0-only with Section 7 terms",
+  "version": "1.0.1",
+  "api": 2,
+  "game_version": ">=0.4.7",
+  "profile": "content",
+  "permissions": [],
+  "dependencies": [
+    "gleaming_frontier@>=1.0.0#gpicart/gleaming-crystal-mods",
+    "gleaming_rematch@>=1.0.0#gpicart/gleaming-crystal-mods",
+    "gleaming_records@>=1.0.0#gpicart/gleaming-crystal-mods"
+  ]
+}

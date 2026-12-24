@@ -1,0 +1,44 @@
+{
+  "id": "gleaming_pack_look",
+  "title": "Modern UI Pack",
+  "author": "gpicart",
+  "summary": "A modern UI for Pokemon Gold, Silver and Crystal in one install: Gleaming UI, Menus, Party, Box, Dex, Pokegear, Battle, Card, Moments and Voxel, Gleaming Crystal's look.",
+  "categories": [
+    "UI"
+  ],
+  "tags": [
+    "gold",
+    "silver",
+    "crystal",
+    "pack",
+    "look",
+    "menus",
+    "pack-look"
+  ],
+  "repo": "https://github.com/gpicart/gleaming-crystal-mods",
+  "github": "gpicart/gleaming-crystal-mods",
+  "automatic_version_check": true,
+  "games": [
+    "gold",
+    "silver",
+    "crystal"
+  ],
+  "license": "GPL-3.0-only with Section 7 terms",
+  "version": "1.0.1",
+  "api": 2,
+  "game_version": ">=0.4.7",
+  "profile": "content",
+  "permissions": [],
+  "dependencies": [
+    "gleaming_ui@>=1.0.0#gpicart/gleaming-crystal-mods",
+    "gleaming_menus@>=1.0.0#gpicart/gleaming-crystal-mods",
+    "gleaming_party@>=1.0.0#gpicart/gleaming-crystal-mods",
+    "gleaming_box@>=1.0.0#gpicart/gleaming-crystal-mods",
+    "gleaming_dex@>=1.0.0#gpicart/gleaming-crystal-mods",
+    "gleaming_pokegear@>=1.0.0#gpicart/gleaming-crystal-mods",
+    "gleaming_battle@>=1.0.0#gpicart/gleaming-crystal-mods",
+    "gleaming_card@>=1.0.0#gpicart/gleaming-crystal-mods",
+    "gleaming_moments@>=1.0.0#gpicart/gleaming-crystal-mods",
+    "gleaming_voxel@>=1.0.0#gpicart/gleaming-crystal-mods"
+  ]
+}
