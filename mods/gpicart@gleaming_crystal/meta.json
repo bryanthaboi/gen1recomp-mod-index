@@ -1,0 +1,35 @@
+{
+  "id": "gleaming_crystal",
+  "title": "Gleaming Crystal",
+  "author": "gpicart",
+  "summary": "Polished Crystal 3.2.3 on gen1recomp's Crystal engine, from your own ROM, with GleamingUI, extra rivals and facilities, and 3D support.",
+  "categories": [
+    "TOTAL_CONVERSION",
+    "CONTENT",
+    "UI"
+  ],
+  "tags": [
+    "crystal",
+    "polished crystal",
+    "johto",
+    "kanto",
+    "difficulty",
+    "ui",
+    "3d",
+    "quality of life"
+  ],
+  "repo": "https://github.com/gpicart/gleaming-crystal",
+  "github": "gpicart/gleaming-crystal",
+  "automatic_version_check": true,
+  "games": [
+    "crystal"
+  ],
+  "license": "GPL-3.0-only with Section 7 terms",
+  "version": "1.0.2",
+  "api": 2,
+  "game_version": ">=0.4.7",
+  "profile": "total_conversion",
+  "permissions": [
+    "engine_internals"
+  ]
+}
