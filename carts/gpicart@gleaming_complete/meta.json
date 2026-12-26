@@ -1,0 +1,323 @@
+{
+  "id": "gleaming_complete",
+  "title": "Gleaming Complete",
+  "author": "gpicart",
+  "tags": [
+    "cart",
+    "crystal",
+    "pack",
+    "johto",
+    "postgame"
+  ],
+  "repo": "https://github.com/gpicart/gleaming-crystal-mods",
+  "github": "gpicart/gleaming-crystal-mods",
+  "downloadURL": "https://github.com/gpicart/gleaming-crystal-mods/releases/latest/download/cart-gleaming_complete.zip",
+  "automatic_version_check": true,
+  "license": "GPL-3.0-only with Section 7 terms",
+  "summary": "Pokemon Crystal with every Gleaming Crystal mod: the look, modern battles, the challenge, comforts and a living Johto",
+  "version": "1.0.1",
+  "base": "crystal",
+  "seal": "open",
+  "shell": "#2f5fae",
+  "mods": [
+    {
+      "id": "gleaming_abilities",
+      "source": "github",
+      "repo": "gpicart/gleaming-crystal-mods",
+      "version": "1.0.1",
+      "sha256": "65ce1e78dcf6ef1c41b9d970299d8cea572cf39f10985cb60e3f8dad0aca7290"
+    },
+    {
+      "id": "gleaming_agenda",
+      "source": "github",
+      "repo": "gpicart/gleaming-crystal-mods",
+      "version": "1.0.1",
+      "sha256": "5651f41ae45300b6cc97027952bce241db4aeac64cbc0a26a15fa6b98f1d7f52"
+    },
+    {
+      "id": "gleaming_ai",
+      "source": "github",
+      "repo": "gpicart/gleaming-crystal-mods",
+      "version": "1.0.1",
+      "sha256": "4f387642ea07cab44026edd672a0d5972ec63b03e8b950daa77a1bc9d82c1a2d"
+    },
+    {
+      "id": "gleaming_battle",
+      "source": "github",
+      "repo": "gpicart/gleaming-crystal-mods",
+      "version": "1.0.1",
+      "sha256": "10aa6b7b096001944b5209f5d95444958d7129248bbf49a74d06778aa33de081"
+    },
+    {
+      "id": "gleaming_box",
+      "source": "github",
+      "repo": "gpicart/gleaming-crystal-mods",
+      "version": "1.0.1",
+      "sha256": "bc70f30624e04b5f94371c4c9e0e57bd967a07b05e4124eaac96a501f210571f"
+    },
+    {
+      "id": "gleaming_card",
+      "source": "github",
+      "repo": "gpicart/gleaming-crystal-mods",
+      "version": "1.0.1",
+      "sha256": "bab32de4ad4b176dfac65ce6d826408cc1ac24991f3d8d1cd8c04532646ec4c1"
+    },
+    {
+      "id": "gleaming_celebi",
+      "source": "github",
+      "repo": "gpicart/gleaming-crystal-mods",
+      "version": "1.0.1",
+      "sha256": "6e420ef9b8b78503b9a44bb1f07dd834b05dad25f9e1daefab58b251872704d6"
+    },
+    {
+      "id": "gleaming_clock",
+      "source": "github",
+      "repo": "gpicart/gleaming-crystal-mods",
+      "version": "1.0.1",
+      "sha256": "ae880f9ba1faf7aa01e42f5dd0c739f643490b7fb58d8e27707db4e3d90653c3"
+    },
+    {
+      "id": "gleaming_comforts",
+      "source": "github",
+      "repo": "gpicart/gleaming-crystal-mods",
+      "version": "1.0.1",
+      "sha256": "498938dcc5ebe049954cb3d12bab107529ffbe42838aaa216a1017d7af4b67b2"
+    },
+    {
+      "id": "gleaming_daily",
+      "source": "github",
+      "repo": "gpicart/gleaming-crystal-mods",
+      "version": "1.0.1",
+      "sha256": "8c7c353c4778866977b3bb04f6a15bc9d471300945964fe9264954535e477248"
+    },
+    {
+      "id": "gleaming_dex",
+      "source": "github",
+      "repo": "gpicart/gleaming-crystal-mods",
+      "version": "1.0.1",
+      "sha256": "8d0aeee63eea41e7e4dc2a1caabaf606980fdc369109bb8a961b584256d7d53f"
+    },
+    {
+      "id": "gleaming_dexnav",
+      "source": "github",
+      "repo": "gpicart/gleaming-crystal-mods",
+      "version": "1.0.1",
+      "sha256": "bf0cdf472fd2666c5b173e03958534c61cbbf69c3ff28f538c9e73e4f137880b"
+    },
+    {
+      "id": "gleaming_difficulty",
+      "source": "github",
+      "repo": "gpicart/gleaming-crystal-mods",
+      "version": "1.0.1",
+      "sha256": "c5ac1cc2b056ca5409ee3f45edb84cdd2e9e62e064cd8817ea5f8bf95417ddae"
+    },
+    {
+      "id": "gleaming_evs",
+      "source": "github",
+      "repo": "gpicart/gleaming-crystal-mods",
+      "version": "1.0.1",
+      "sha256": "d9a47af3399f69aabcb788073fd02305e30cc640c1af9add7d9da190d7b87237"
+    },
+    {
+      "id": "gleaming_exp",
+      "source": "github",
+      "repo": "gpicart/gleaming-crystal-mods",
+      "version": "1.0.1",
+      "sha256": "d65501904343d5ce060d1158fc0277d742cc75d7b4bca63bcdbbb10ed1ec6277"
+    },
+    {
+      "id": "gleaming_frontier",
+      "source": "github",
+      "repo": "gpicart/gleaming-crystal-mods",
+      "version": "1.0.1",
+      "sha256": "c40c49a50a8bf799dc39924c83570cb40bb421ee100777429a91d00ca3a765bd"
+    },
+    {
+      "id": "gleaming_house",
+      "source": "github",
+      "repo": "gpicart/gleaming-crystal-mods",
+      "version": "1.0.1",
+      "sha256": "fce1f0bedd469e3b60595d32bf66d9a8845c1502b39a84f93adfe6ffcfaa7e6c"
+    },
+    {
+      "id": "gleaming_items",
+      "source": "github",
+      "repo": "gpicart/gleaming-crystal-mods",
+      "version": "1.0.1",
+      "sha256": "ebf81ae0b82cb80d2f7af43b144fc219dcb4cb9a56552e0ba726efec5e3e4e01"
+    },
+    {
+      "id": "gleaming_ivs",
+      "source": "github",
+      "repo": "gpicart/gleaming-crystal-mods",
+      "version": "1.0.1",
+      "sha256": "c4b2d5331c5453843c0fae19f1c37faffebf1c308a26fb7f95c8fa31f8c7a99b"
+    },
+    {
+      "id": "gleaming_menus",
+      "source": "github",
+      "repo": "gpicart/gleaming-crystal-mods",
+      "version": "1.0.1",
+      "sha256": "baec5c6b60c6ed3dd584e3819d9028b9fbffd02d9a5d3bb50aba492b29d3a949"
+    },
+    {
+      "id": "gleaming_moments",
+      "source": "github",
+      "repo": "gpicart/gleaming-crystal-mods",
+      "version": "1.0.1",
+      "sha256": "189cd43086a0ffbac285c9178319dc493e002571c2e6141c0fefc358d8b3db53"
+    },
+    {
+      "id": "gleaming_moveset",
+      "source": "github",
+      "repo": "gpicart/gleaming-crystal-mods",
+      "version": "1.0.1",
+      "sha256": "04b33a9aab9044f50dd18af1016efd4ed5c4154886cb572268e8720806d9527d"
+    },
+    {
+      "id": "gleaming_natures",
+      "source": "github",
+      "repo": "gpicart/gleaming-crystal-mods",
+      "version": "1.0.1",
+      "sha256": "d2d7f1717192cb2a18efd294401eb10e2455386fd8d69e886ab4a718294d7515"
+    },
+    {
+      "id": "gleaming_party",
+      "source": "github",
+      "repo": "gpicart/gleaming-crystal-mods",
+      "version": "1.0.1",
+      "sha256": "59db8be6d926ace18aebee50f02623a19176687b42755c85cc9bc87ff6b90613"
+    },
+    {
+      "id": "gleaming_pokegear",
+      "source": "github",
+      "repo": "gpicart/gleaming-crystal-mods",
+      "version": "1.0.1",
+      "sha256": "ebb75ccaa9b7e1e8acb49edfbae6982879dc6d917bb4489bbd07fc6c2bd039f4"
+    },
+    {
+      "id": "gleaming_records",
+      "source": "github",
+      "repo": "gpicart/gleaming-crystal-mods",
+      "version": "1.0.1",
+      "sha256": "e9475b7265565162bd6400e264b90d744d83e7e7ec31fc450edb2cff9cec23ef"
+    },
+    {
+      "id": "gleaming_rematch",
+      "source": "github",
+      "repo": "gpicart/gleaming-crystal-mods",
+      "version": "1.0.1",
+      "sha256": "8137ee5370d0e45e91fdb4ed7980ccc88145d91f8f4b8704e779132932351e45"
+    },
+    {
+      "id": "gleaming_rivals",
+      "source": "github",
+      "repo": "gpicart/gleaming-crystal-mods",
+      "version": "1.0.1",
+      "sha256": "0039a1bfacef90d369f3698d083ba221ea5d0e5a7dc767988bfad926a63f55eb"
+    },
+    {
+      "id": "gleaming_rockets",
+      "source": "github",
+      "repo": "gpicart/gleaming-crystal-mods",
+      "version": "1.0.1",
+      "sha256": "98ecf9f91e80553b489952c49e7c94b2f1becb24a969b14f79b861f7facad3aa"
+    },
+    {
+      "id": "gleaming_runs",
+      "source": "github",
+      "repo": "gpicart/gleaming-crystal-mods",
+      "version": "1.0.1",
+      "sha256": "dc97aa7e11ee61ac9aa9580272f8339ae0c096a346d4fa2ee9c59c35101e1ced"
+    },
+    {
+      "id": "gleaming_scaling",
+      "source": "github",
+      "repo": "gpicart/gleaming-crystal-mods",
+      "version": "1.0.1",
+      "sha256": "141a8bf25729047f4b85dfc5cf886847de74ee90ab25736c4de2375815382da4"
+    },
+    {
+      "id": "gleaming_shiny",
+      "source": "github",
+      "repo": "gpicart/gleaming-crystal-mods",
+      "version": "1.0.1",
+      "sha256": "727f10b725b05a65b6f9e77ef4d32b5e2c997e5883752f778766303105dd8706"
+    },
+    {
+      "id": "gleaming_split",
+      "source": "github",
+      "repo": "gpicart/gleaming-crystal-mods",
+      "version": "1.0.1",
+      "sha256": "5ba86aa8186d26b6404e4039ae981b53797f74479b2e206ba445f385a9fcdd16"
+    },
+    {
+      "id": "gleaming_ui",
+      "source": "github",
+      "repo": "gpicart/gleaming-crystal-mods",
+      "version": "1.0.1",
+      "sha256": "dc186377c3307bb62bbeff8be0845a11318b08194b038e7bb94e2b64c3c2e4d9"
+    },
+    {
+      "id": "gleaming_unlocks",
+      "source": "github",
+      "repo": "gpicart/gleaming-crystal-mods",
+      "version": "1.0.1",
+      "sha256": "dee34ee9a1aafec2ec5620e54e60cb6cdac9e3ae0f24aac1dad5258c00533e3b"
+    },
+    {
+      "id": "gleaming_voxel",
+      "source": "github",
+      "repo": "gpicart/gleaming-crystal-mods",
+      "version": "1.0.1",
+      "sha256": "eefdabb6570cd1153bb6f7e65f589a26afdc5758861c39b9cb89acafbe7b0716"
+    },
+    {
+      "id": "gleaming_wild",
+      "source": "github",
+      "repo": "gpicart/gleaming-crystal-mods",
+      "version": "1.0.1",
+      "sha256": "b2a4c9890439d231035c6cf972cc42bcca4079f75182256470ae55109a6b3245"
+    }
+  ],
+  "load_order": [
+    "gleaming_abilities",
+    "gleaming_celebi",
+    "gleaming_clock",
+    "gleaming_evs",
+    "gleaming_items",
+    "gleaming_ivs",
+    "gleaming_natures",
+    "gleaming_records",
+    "gleaming_scaling",
+    "gleaming_shiny",
+    "gleaming_split",
+    "gleaming_moveset",
+    "gleaming_ai",
+    "gleaming_ui",
+    "gleaming_battle",
+    "gleaming_dex",
+    "gleaming_exp",
+    "gleaming_menus",
+    "gleaming_frontier",
+    "gleaming_card",
+    "gleaming_moments",
+    "gleaming_party",
+    "gleaming_comforts",
+    "gleaming_box",
+    "gleaming_pokegear",
+    "gleaming_agenda",
+    "gleaming_rivals",
+    "gleaming_difficulty",
+    "gleaming_rematch",
+    "gleaming_house",
+    "gleaming_rockets",
+    "gleaming_unlocks",
+    "gleaming_voxel",
+    "gleaming_wild",
+    "gleaming_daily",
+    "gleaming_dexnav",
+    "gleaming_runs"
+  ],
+  "game_version": ">=0.4.7"
+}

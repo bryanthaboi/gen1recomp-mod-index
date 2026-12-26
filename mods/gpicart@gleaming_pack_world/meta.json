@@ -1,0 +1,37 @@
+{
+  "id": "gleaming_pack_world",
+  "title": "Living World Pack",
+  "author": "gpicart",
+  "summary": "A living world for Pokemon Crystal in one install: Gleaming Clock, Agenda, Daily, Rockets, Rivals and House (and UI): daily events, new rivals and a house of your own.",
+  "categories": [
+    "GAMEPLAY"
+  ],
+  "tags": [
+    "crystal",
+    "pack",
+    "events",
+    "world",
+    "pack-world"
+  ],
+  "repo": "https://github.com/gpicart/gleaming-crystal-mods",
+  "github": "gpicart/gleaming-crystal-mods",
+  "automatic_version_check": true,
+  "games": [
+    "crystal"
+  ],
+  "license": "GPL-3.0-only with Section 7 terms",
+  "version": "1.0.1",
+  "api": 2,
+  "game_version": ">=0.4.7",
+  "profile": "content",
+  "permissions": [],
+  "dependencies": [
+    "gleaming_clock@>=1.0.0#gpicart/gleaming-crystal-mods",
+    "gleaming_ui@>=1.0.0#gpicart/gleaming-crystal-mods",
+    "gleaming_agenda@>=1.0.0#gpicart/gleaming-crystal-mods",
+    "gleaming_daily@>=1.0.0#gpicart/gleaming-crystal-mods",
+    "gleaming_rockets@>=1.0.0#gpicart/gleaming-crystal-mods",
+    "gleaming_rivals@>=1.0.0#gpicart/gleaming-crystal-mods",
+    "gleaming_house@>=1.0.0#gpicart/gleaming-crystal-mods"
+  ]
+}
