@@ -1,0 +1,19 @@
+{
+  "id": "kanto_pinball",
+  "title": "Kanto Pinball",
+  "author": "THCrazy420",
+  "summary": "Catch Pokémon across eight pinball tables, uncover two secret tables and earn prizes for your adventure. Challenge a friend on four local head-to-head tables.",
+  "version": "15.0.3",
+  "categories": ["GAMEPLAY", "CONTENT"],
+  "tags": ["pinball", "arcade", "minigame", "local multiplayer", "prizes"],
+  "repo": "https://github.com/THCrazy420/Gen1recomp-Kanto-Pinball",
+  "github": "THCrazy420/Gen1recomp-Kanto-Pinball",
+  "automatic_version_check": true,
+  "api": 2,
+  "games": ["red", "blue", "yellow", "gold", "silver", "crystal", "firered", "leafgreen", "ruby", "sapphire", "emerald"],
+  "profile": "content",
+  "affects_link": false,
+  "permissions": ["engine_internals"],
+  "dependencies": [],
+  "conflicts": []
+}
