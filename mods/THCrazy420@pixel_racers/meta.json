@@ -1,0 +1,35 @@
+{
+  "id": "pixel_racers",
+  "title": "Pixel Racers",
+  "author": "THCrazy420",
+  "summary": "Race as one of 12 Pokémon, explore Free Roam with up to four local players and trade arcade credits for items in your adventure’s Bag.",
+  "version": "0.6.16",
+  "categories": [
+    "GAMEPLAY",
+    "CONTENT",
+    "UI"
+  ],
+  "tags": [
+    "racing",
+    "kart racing",
+    "split screen",
+    "local multiplayer",
+    "free roam",
+    "arcade",
+    "woobos",
+    "woobledex"
+  ],
+  "repo": "https://github.com/THCrazy420/Gen1recomp-Pixel-Racers",
+  "github": "THCrazy420/Gen1recomp-Pixel-Racers",
+  "automatic_version_check": true,
+  "api": 3,
+  "games": [
+    "gen1",
+    "gen2",
+    "gen3"
+  ],
+  "profile": "content",
+  "permissions": [
+    "engine_internals"
+  ]
+}
