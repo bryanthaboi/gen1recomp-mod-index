@@ -14,7 +14,7 @@ export const MAX_THUMB_BYTES = 2 * 1024 * 1024;
 export const MAX_DESCRIPTION_BYTES = 64 * 1024;
 export const ALLOWED_FILES = new Set(['meta.json', 'description.md', 'thumbnail.png', 'thumbnail.jpg']);
 
-export const API3_GAMES = new Set(['heartgold', 'black', 'gen4', 'gen5']);
+export const API3_GAMES = new Set(['heartgold', 'soulsilver', 'black', 'gen4', 'gen5']);
 
 const MAGIC = {
   'thumbnail.png': [0x89, 0x50, 0x4e, 0x47],
