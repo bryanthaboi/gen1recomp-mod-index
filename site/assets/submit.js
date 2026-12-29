@@ -261,6 +261,7 @@ function buildModMeta() {
     fixed_release_tag: $('fixed_release_tag').value.trim(),
     game_version: $('game_version').value.trim(),
     license: $('license').value.trim(),
+    games: list($('games').value.toLowerCase()),
     dependencies: list($('dependencies').value),
     conflicts: list($('conflicts').value),
     permissions: [...document.querySelectorAll('.perm:checked')].map((b) => b.value),
