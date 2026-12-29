@@ -122,7 +122,7 @@ test('game targets accept every supported game and generation', () => {
     'firered', 'leafgreen', 'ruby', 'sapphire', 'emerald', 'heartgold', 'black',
     'gen1', 'gen2', 'gen3', 'gen4', 'gen5', 'frlg', 'rse', 'all'];
   assert.deepEqual(validate({ ...GOOD_META, games }, schema), []);
-  assert.match(validate({ ...GOOD_META, games: ['unknown_game'] }, schema).join(), /is not one of/);
+  assert.match(validate({ ...GOOD_META, games: ['unknown_game'] }, schema).join(), /"unknown_game" is not one of the accepted values$/);
 });
 
 test('games that need mod API 3 are refused below it', () => {

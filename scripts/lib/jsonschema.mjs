@@ -3,6 +3,8 @@
 // single source of truth beats hand-rolled field checks that drift from it,
 // and a dependency-free validator keeps CI to a bare `node`.
 
+const MAX_LISTED = 12;
+
 const TYPES = {
   object: (v) => v !== null && typeof v === 'object' && !Array.isArray(v),
   array: Array.isArray,
@@ -28,7 +30,7 @@ export function validate(value, schema, path = '') {
   }
 
   if (schema.enum && !schema.enum.includes(value)) {
-    errors.push(`${at}: ${JSON.stringify(value)} is not one of ${schema.enum.join(', ')}`);
+    errors.push(`${at}: ${JSON.stringify(value)} is not one of ${schema.enum.length > MAX_LISTED ? 'the accepted values' : schema.enum.join(', ')}`);
   }
 
   if (typeof value === 'string') {
