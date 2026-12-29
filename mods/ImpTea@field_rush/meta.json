@@ -1,0 +1,19 @@
+{
+  "id": "field_rush",
+  "title": "Real Time Combat",
+  "author": "ImpTea",
+  "version": "0.9.5",
+  "categories": ["GAMEPLAY"],
+  "summary": "Dodge, aim and switch Pokémon in real-time battles on the overworld in FireRed, LeafGreen, Ruby, Sapphire and Emerald. Requires a Red Rescue Team ROM.",
+  "tags": ["real time", "combat", "gen3", "kanto", "hoenn", "overworld", "battles"],
+  "repo": "https://github.com/imp-tea/real-time-combat",
+  "github": "imp-tea/real-time-combat",
+  "automatic_version_check": true,
+  "api": 3,
+  "game_version": "0.4.20 || 0.4.21",
+  "games": ["firered", "leafgreen", "ruby", "sapphire", "emerald"],
+  "profile": "overhaul",
+  "affects_link": true,
+  "permissions": ["engine_internals"],
+  "license": "GPLv3 with additional terms (see LICENSE.MD)"
+}
