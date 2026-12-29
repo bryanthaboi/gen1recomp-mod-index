@@ -59,7 +59,7 @@ so an entry is mostly a copy of what the mod already declares.
 | `github` | recommended | `owner/repo` — turns on version tracking, here and in the launcher |
 | `downloadURL` | | direct link to an installable `.zip`; required when there is no `github` |
 | `summary`, `tags`, `license` | | listing polish |
-| `api`, `game_version`, `profile`, `affects_link`, `experimental`, `permissions`, `dependencies`, `conflicts` | | copied from the manifest so the index can warn before an install |
+| `api`, `games`, `game_version`, `profile`, `affects_link`, `experimental`, `permissions`, `dependencies`, `conflicts` | | copied from the manifest so the index can warn before an install |
 | `automatic_version_check`, `fixed_release_tag` | | follow the newest release, or pin one |
 
 ## carts/meta.json

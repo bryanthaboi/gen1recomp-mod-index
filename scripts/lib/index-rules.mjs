@@ -14,6 +14,8 @@ export const MAX_THUMB_BYTES = 2 * 1024 * 1024;
 export const MAX_DESCRIPTION_BYTES = 64 * 1024;
 export const ALLOWED_FILES = new Set(['meta.json', 'description.md', 'thumbnail.png', 'thumbnail.jpg']);
 
+export const API3_GAMES = new Set(['heartgold', 'black', 'gen4', 'gen5']);
+
 const MAGIC = {
   'thumbnail.png': [0x89, 0x50, 0x4e, 0x47],
   'thumbnail.jpg': [0xff, 0xd8, 0xff],
@@ -166,6 +168,7 @@ export function checkModFolder(dir, folder, schema) {
     fail('201', `meta.json ${message}`);
   }
   checkIdentity(meta, folderMatch, fail);
+  checkGames(meta, fail);
   checkDistribution(meta, fail, warn);
 
   if (meta.profile === 'total_conversion' && meta.affects_link === false) {
@@ -267,6 +270,12 @@ export function listEntryFolders(root) {
     .filter((e) => e.isDirectory())
     .map((e) => e.name)
     .sort();
+}
+
+function checkGames(meta, fail) {
+  if ((meta.api ?? 1) >= 3 || !Array.isArray(meta.games)) return;
+  const gated = meta.games.filter((game) => API3_GAMES.has(game));
+  if (gated.length) fail('204', `games "${gated.join('", "')}" need "api": 3`);
 }
 
 const slug = (s) => String(s).toLowerCase().replace(/[^a-z0-9]/g, '');

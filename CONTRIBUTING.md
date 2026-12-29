@@ -88,7 +88,7 @@ carry that `file` under that `md5`. Credit every mod author in
 - Your download is a `.zip` with the mod's files **at the archive root**, not
   nested in a folder. `python3 tools/modkit.py add-release-workflow your_mod`
   produces exactly that.
-- `meta.json` matches your `manifest.json` — same `id`, `api`, `profile`,
+- `meta.json` matches your `manifest.json` — same `id`, `api`, `games`, `profile`,
   `permissions`, `dependencies`, `conflicts`.
 
 ## Keeping the listing current

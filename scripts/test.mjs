@@ -119,9 +119,27 @@ test('worker compute permission is accepted without allowing unknown permissions
 
 test('game targets accept every supported game and generation', () => {
   const games = ['red', 'blue', 'yellow', 'gold', 'silver', 'crystal',
-    'firered', 'leafgreen', 'ruby', 'sapphire', 'emerald', 'gen1', 'gen2', 'gen3', 'frlg', 'rse', 'all'];
+    'firered', 'leafgreen', 'ruby', 'sapphire', 'emerald', 'heartgold', 'black',
+    'gen1', 'gen2', 'gen3', 'gen4', 'gen5', 'frlg', 'rse', 'all'];
   assert.deepEqual(validate({ ...GOOD_META, games }, schema), []);
   assert.match(validate({ ...GOOD_META, games: ['unknown_game'] }, schema).join(), /is not one of/);
+});
+
+test('games that need mod API 3 are refused below it', () => {
+  const entry = (patch) => messages(withEntry({ 'meta.json': JSON.stringify({ ...GOOD_META, ...patch }) }));
+  for (const game of ['heartgold', 'black', 'gen4', 'gen5']) {
+    assert.doesNotMatch(entry({ api: 3, games: ['all', game] }), /MI204/);
+    assert.match(entry({ api: 2, games: ['red', game] }), /MI204/);
+    assert.match(entry({ games: [game] }), /MI204/);
+  }
+  assert.doesNotMatch(entry({ api: 2, games: ['all'] }), /MI204/);
+  assert.doesNotMatch(entry({}), /MI204/);
+});
+
+test('games without cart support are refused as a cart base', () => {
+  for (const base of ['heartgold', 'black']) {
+    assert.match(messages(withCart(cart({ base }))), /CI201/);
+  }
 });
 
 test('Untamed Advanced declares its supported Gen 3 games', () => {

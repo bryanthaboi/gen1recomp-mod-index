@@ -93,7 +93,7 @@
       "type": "array",
       "uniqueItems": true,
       "items": {
-        "enum": ["red", "blue", "yellow", "gold", "silver", "crystal", "firered", "leafgreen", "ruby", "sapphire", "emerald", "gen1", "gen2", "gen3", "frlg", "rse", "all"]
+        "enum": ["red", "blue", "yellow", "gold", "silver", "crystal", "firered", "leafgreen", "ruby", "sapphire", "emerald", "heartgold", "black", "gen1", "gen2", "gen3", "gen4", "gen5", "frlg", "rse", "all"]
       },
       "description": "Game generations or version IDs this mod supports."
     },
