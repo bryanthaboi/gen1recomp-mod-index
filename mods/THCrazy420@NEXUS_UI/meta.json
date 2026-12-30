@@ -19,7 +19,7 @@
   "repo": "https://github.com/THCrazy420/Gen1recomp-Nexus-UI",
   "github": "THCrazy420/Gen1recomp-Nexus-UI",
   "automatic_version_check": true,
-  "fixed_release_tag": "1.0.83",
+  "fixed_release_tag": "1.0.83+index.1",
   "api": 2,
   "games": [
     "gen1"
@@ -41,5 +41,6 @@
     "gen1_modern_ui",
     "customize_ui",
     "ultra_modern_ui"
-  ]
+  ],
+  "downloadURL": "https://github.com/THCrazy420/Gen1recomp-Nexus-UI/releases/download/1.0.83%2Bindex.1/NEXUS_UI-1.0.83.zip"
 }
