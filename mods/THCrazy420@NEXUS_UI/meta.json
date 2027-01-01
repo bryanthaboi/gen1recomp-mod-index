@@ -1,0 +1,46 @@
+{
+  "id": "NEXUS_UI",
+  "title": "Nexus UI",
+  "author": "THCrazy420",
+  "version": "1.0.83",
+  "summary": "A themed overhaul of Gen1Recomp's menus, battle interface, Pokédex and trainer displays.",
+  "categories": [
+    "UI",
+    "QOL",
+    "ART"
+  ],
+  "tags": [
+    "interface",
+    "menus",
+    "pokedex",
+    "themes",
+    "battle hud"
+  ],
+  "repo": "https://github.com/THCrazy420/Gen1recomp-Nexus-UI",
+  "github": "THCrazy420/Gen1recomp-Nexus-UI",
+  "automatic_version_check": true,
+  "fixed_release_tag": "1.0.83+index.1",
+  "api": 2,
+  "games": [
+    "gen1"
+  ],
+  "game_version": "0.0.0-dev || >=0.1.69 <3.0.0",
+  "profile": "overhaul",
+  "affects_link": false,
+  "permissions": [
+    "engine_internals"
+  ],
+  "dependencies": [],
+  "conflicts": [
+    "rexs_ui_overhaul",
+    "colosseum_ui_overhaul",
+    "modern_start_menu_ui",
+    "modern_party_ui",
+    "modern_pc_ui",
+    "gen3_battle_ui",
+    "gen1_modern_ui",
+    "customize_ui",
+    "ultra_modern_ui"
+  ],
+  "downloadURL": "https://github.com/THCrazy420/Gen1recomp-Nexus-UI/releases/download/1.0.83%2Bindex.1/NEXUS_UI-1.0.83.zip"
+}
