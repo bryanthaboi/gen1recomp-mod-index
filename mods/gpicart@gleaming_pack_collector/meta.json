@@ -1,0 +1,35 @@
+{
+  "id": "gleaming_pack_collector",
+  "title": "Shiny & Pokedex Hunting Pack",
+  "author": "gpicart",
+  "summary": "Shiny hunting and Pokedex completion for Pokemon Crystal in one install: Gleaming DexNav, Shiny, Wild and Celebi (and UI): chains, Gold/Silver wild Pokemon, legends.",
+  "categories": [
+    "GAMEPLAY"
+  ],
+  "tags": [
+    "crystal",
+    "pack",
+    "pokedex",
+    "shiny",
+    "pack-collector"
+  ],
+  "repo": "https://github.com/gpicart/gleaming-crystal-mods",
+  "github": "gpicart/gleaming-crystal-mods",
+  "automatic_version_check": true,
+  "games": [
+    "crystal"
+  ],
+  "license": "GPL-3.0-only with Section 7 terms",
+  "version": "1.0.1",
+  "api": 2,
+  "game_version": ">=0.4.7",
+  "profile": "content",
+  "permissions": [],
+  "dependencies": [
+    "gleaming_dexnav@>=1.0.0#gpicart/gleaming-crystal-mods",
+    "gleaming_shiny@>=1.0.0#gpicart/gleaming-crystal-mods",
+    "gleaming_wild@>=1.0.0#gpicart/gleaming-crystal-mods",
+    "gleaming_celebi@>=1.0.0#gpicart/gleaming-crystal-mods",
+    "gleaming_ui@>=1.0.0#gpicart/gleaming-crystal-mods"
+  ]
+}

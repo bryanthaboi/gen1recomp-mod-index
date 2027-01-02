@@ -1,0 +1,36 @@
+{
+  "id": "gleaming_pack_comforts",
+  "title": "Quality of Life Pack",
+  "author": "gpicart",
+  "summary": "Quality of life for Pokemon Gold, Silver and Crystal in one install: Gleaming Comforts and Exp: running, Repel prompts, reusable TMs, autosaves, experience options and Exp. Candies.",
+  "categories": [
+    "QOL"
+  ],
+  "tags": [
+    "gold",
+    "silver",
+    "crystal",
+    "pack",
+    "comforts",
+    "options",
+    "pack-comforts"
+  ],
+  "repo": "https://github.com/gpicart/gleaming-crystal-mods",
+  "github": "gpicart/gleaming-crystal-mods",
+  "automatic_version_check": true,
+  "games": [
+    "gold",
+    "silver",
+    "crystal"
+  ],
+  "license": "GPL-3.0-only with Section 7 terms",
+  "version": "1.0.1",
+  "api": 2,
+  "game_version": ">=0.4.7",
+  "profile": "content",
+  "permissions": [],
+  "dependencies": [
+    "gleaming_comforts@>=1.0.0#gpicart/gleaming-crystal-mods",
+    "gleaming_exp@>=1.0.0#gpicart/gleaming-crystal-mods"
+  ]
+}

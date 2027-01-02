@@ -1,0 +1,41 @@
+{
+  "id": "gleaming_pack_modern",
+  "title": "Modern Battle Mechanics Pack",
+  "author": "gpicart",
+  "summary": "Modern battle mechanics for Pokemon Gold, Silver and Crystal in one install: physical/special split, abilities, natures, IVs, EVs, movesets and items, by Gleaming Crystal Mods.",
+  "categories": [
+    "GAMEPLAY"
+  ],
+  "tags": [
+    "gold",
+    "silver",
+    "crystal",
+    "pack",
+    "battle",
+    "abilities",
+    "pack-modern"
+  ],
+  "repo": "https://github.com/gpicart/gleaming-crystal-mods",
+  "github": "gpicart/gleaming-crystal-mods",
+  "automatic_version_check": true,
+  "games": [
+    "gold",
+    "silver",
+    "crystal"
+  ],
+  "license": "GPL-3.0-only with Section 7 terms",
+  "version": "1.0.1",
+  "api": 2,
+  "game_version": ">=0.4.7",
+  "profile": "content",
+  "permissions": [],
+  "dependencies": [
+    "gleaming_split@>=1.0.0#gpicart/gleaming-crystal-mods",
+    "gleaming_moveset@>=1.0.0#gpicart/gleaming-crystal-mods",
+    "gleaming_abilities@>=1.0.0#gpicart/gleaming-crystal-mods",
+    "gleaming_natures@>=1.0.0#gpicart/gleaming-crystal-mods",
+    "gleaming_evs@>=1.0.0#gpicart/gleaming-crystal-mods",
+    "gleaming_ivs@>=1.0.0#gpicart/gleaming-crystal-mods",
+    "gleaming_items@>=1.0.0#gpicart/gleaming-crystal-mods"
+  ]
+}
